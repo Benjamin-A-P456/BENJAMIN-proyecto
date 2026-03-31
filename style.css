@@ -40,3 +40,6 @@ input[type="submit"]:hover {
     background-color: white;
     color: green;
 }
+.hide {
+    display: none;
+}
