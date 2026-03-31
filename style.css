@@ -1,6 +1,42 @@
+@font-face {
+  font-family: 'Determination';
+  src: url('./fonts/determination.ttf') format('truetype');
+}
 body {
-    background-color: gray;
+    background-color: rgb(6, 19, 57);
 }
 h1 {
     color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 4rem;
+    font-family: 'Determination', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 5rem;
+}
+.Input-text {
+    padding: 1rem;
+    width: 60%;
+    font-size: 2rem;
+    font-family: 'Determination', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 2rem;
+    border: 3px solid black;
+}
+.FormContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+input[type="submit"] {
+    color: white;
+    padding: 1.5rem 3rem;
+    margin: 3rem;
+    font-size: 2rem;
+    background-color: green;
+    transition: all .3s ease-in-out;
+    font-family: 'Determination', Tahoma, Geneva, Verdana, sans-serif;
+}
+input[type="submit"]:hover {
+    background-color: white;
+    color: green;
 }
