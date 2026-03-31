@@ -1,2 +1,2 @@
-nombre = "Benjamin";
+nombre = "Pepe";
 console.log(nombre);
