@@ -23,8 +23,8 @@ const answers = {
     }
 };
 const loveAnswers = {
-    Benjamin: ["Ximena", "Nayeli", "Emilia", "Nobody"],
-    Reimond: ["Milena", "Loayza", "Ismail", "Elena"]
+    Benjamin: ["Ximena", "Nayeli", "Emilia", "Nobody", "Reimond"],
+    Reimond: ["Milena", "Loayza", "Ismail", "Elena", "Benjamin"]
 };
 
 // FUNCIONES
@@ -100,38 +100,63 @@ btnSubmit.addEventListener("click", (event) => {
         let validAnswers = loveAnswers[name];
 
         if (validAnswers.includes(love)) {
+
             // BENJAMIN
-            if (love === "Ximena") {
-                inputText.value = "";
-                div.innerHTML = `<h2 class="menssageIncorrect">Is she the one?</h2>`
-            } else if (love === "Nayeli") {
-                inputText.value = "";
-                div.innerHTML = `<h2 class="menssageIncorrect">The owner loved her in 2024!</h2>`
-            } else if (love === "Emilia") {
-                inputText.value = "";
-                div.innerHTML = `<h2 class="menssageIncorrect">In 2023, it was everything!</h2>`
-            } else if (love === "Nobody") {
-                inputText.value = "";
-                div.innerHTML = `<h2 class="menssageCorrect">Correct!</h2>`
-            } else if (love === "Milena") { // REIMOND
-                inputText.value = "";
-                div.innerHTML = `<h2 class="menssageCorrect">Correct!</h2>`
-            } else if (love === "Loayza") {
-                inputText.value = "";
-                div.innerHTML = `<h2 class="menssageIncorrect">At least you tried...</h2>`
-            } else if (love === "Ismail") {
-                inputText.value = "";
-                div.innerHTML = `<h2 class="menssageIncorrect">Just due to the pool!</h2>`
-            } else if (love === "Elena") {
-                inputText.value = "";
-                div.innerHTML = `<h2 class="menssageIncorrect">Really bro?</h2>`
-            } 
+            if (name === "Benjamin") {
+
+                if (love === "Ximena") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageIncorrect">Is she the one?</h2>`;
+                } else if (love === "Nayeli") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageIncorrect">The owner loved her in 2024!</h2>`;
+                } else if (love === "Emilia") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageIncorrect">In 2023, it was everything!</h2>`;
+                } else if (love === "Nobody") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageCorrect">Correct!</h2>`;
+                    window.open("https://www.youtube.com/@benlubean8063", "_blank");
+                    localStorage.setItem("playerName", player.name);
+                    window.location.href = "final.html";
+                } else if (love === "Reimond") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageIncorrect">WTF BRO💀💀💀</h2>`;
+                    window.open("https://www.youtube.com/watch?v=gGBjFVXLbyE", "_blank");
+                }
+
+            }
+
+            // REIMOND
+            if (name === "Reimond") {
+
+                if (love === "Milena") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageCorrect">Correct!</h2>`;
+                    window.open("https://www.youtube.com/@ReyInkYT", "_blank");
+                    localStorage.setItem("playerName", player.name);
+                    window.location.href = "final.html";
+                } else if (love === "Loayza") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageIncorrect">At least you tried...</h2>`;
+                    window.open("https://www.instagram.com/p/DQQZAg9jVmf/", "_blank");
+                } else if (love === "Ismail") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageIncorrect">Just due to the pool!</h2>`;
+                } else if (love === "Elena") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageIncorrect">Really bro?</h2>`;
+                } else if (love === "Benjamin") {
+                    inputText.value = "";
+                    div.innerHTML = `<h2 class="menssageIncorrect">WTF BRO💀💀💀</h2>`;
+                    window.open("https://www.youtube.com/watch?v=gGBjFVXLbyE", "_blank");
+                }
+
+            }
+
         } else if (love === "") {
             inputText.value = "";
             div.innerHTML = `<h2 class="menssageIncorrect">Write to someone!</h2>`
-        } else if (love === "Benjamin" || love === "Reimond") {
-            inputText.value = "";
-            div.innerHTML = `<h2 class="menssageIncorrect">WTF BRO?</h2>`
         } else {
             inputText.value = "";
             div.innerHTML = `<h2 class="menssageIncorrect">The owner doesn't love ${love}</h2>`
